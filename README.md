@@ -21,9 +21,9 @@ A simple Python-based blood bank management system that matches donors with comp
 - View donors and recipients using options 4 and 5.
 
 ## Screenshots 
-![6](https://github.com/user-attachments/assets/2b155fa2-c120-45bf-9e78-c2f3e9987f57)
-![5](https://github.com/user-attachments/assets/35404c65-8a27-42cc-a976-c454dcc573ff)
-![4](https://github.com/user-attachments/assets/5b8f2df3-9424-4027-8bb5-0468c5bdc477)
-![3](https://github.com/user-attachments/assets/28d4fdec-4fbb-453a-868f-05a0adb0c36c)
-![2](https://github.com/user-attachments/assets/138a53ca-5765-4685-8ac6-fafe3d00409e)
 ![1](https://github.com/user-attachments/assets/073b0194-3650-4111-a8a4-6d7891927ee4)
+![2](https://github.com/user-attachments/assets/138a53ca-5765-4685-8ac6-fafe3d00409e)
+![3](https://github.com/user-attachments/assets/28d4fdec-4fbb-453a-868f-05a0adb0c36c)
+![4](https://github.com/user-attachments/assets/5b8f2df3-9424-4027-8bb5-0468c5bdc477)
+![5](https://github.com/user-attachments/assets/35404c65-8a27-42cc-a976-c454dcc573ff)
+![6](https://github.com/user-attachments/assets/2b155fa2-c120-45bf-9e78-c2f3e9987f57)
